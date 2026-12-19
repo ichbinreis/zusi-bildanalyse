@@ -1,0 +1,20 @@
+I am the creator and primary maintainer of Zusi Bildanalyse, an AI-powered application designed to simplify railway infrastructure development within the Zusi 3 railway simulation ecosystem.
+
+My background in railway simulation development dates back to Train Simulator Classic, where I worked on the Karlsruhe–Heidelberg railway route. Today, I am developing more than 70 kilometres of railway infrastructure between Ladenburg and Frankfurt am Main, including suburban railway lines and additional connecting routes around Darmstadt.
+
+One of the most time-consuming challenges in railway simulation development is identifying suitable existing 3D assets among thousands of available objects.
+
+To address this, I developed a Python-based application using OpenCLIP, image embeddings and visual similarity search. Developers can provide real-world photographs or screenshots and automatically identify visually matching objects from a database of approximately 6,000 assets.
+
+The application also provides object paths, background removal and compatibility warnings to simplify integration into the existing route development workflow.
+
+Beyond this public project, I have developed an extensive AI-assisted production workflow involving procedural 3D modelling, automated texture generation, geospatial data processing, mesh optimization, native LS3 file generation and automated geometry validation.
+
+ChatGPT already plays an important role in creating realistic architectural textures from photographic references, particularly for buildings, railway infrastructure and complex urban environments.
+
+My goal is to further develop Zusi Bildanalyse with improved visual retrieval, automated asset classification, database maintenance, testing and integration with existing development tools.
+
+My upcoming project, Frankfurt (Main) Hauptbahnhof, will be my largest and most technically demanding undertaking to date. It provides a real-world development environment for improving these tools and making them reusable by other railway simulation developers.
+
+Community discussion and feedback:
+https://forum.zusi.de/viewtopic.php?t=20208
