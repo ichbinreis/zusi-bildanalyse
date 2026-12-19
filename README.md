@@ -1,3 +1,5 @@
+# for more information on my projects, see "information"
+
 # zusi-bildanalyse
 
 ## Getting started
